@@ -19,7 +19,7 @@
 > First-year **B.Tech Computer Science & Engineering** student at **Manav Rachna International Institute of Research and Studies (MRIIRS)**, Faridabad `[2026 – 2030]`.
 
 - **Core Focus:** Studying computer science fundamentals, memory architecture, pointers, and **Data Structures & Algorithms (DSA)** in **C and C++**.
-- **Web Development:** Architecting full-stack web applications and tools using **React**, **TypeScript**, **Python**, and **Flask**.
+- **Web & Mobile Development:** Architecting full-stack web apps (**React**, **TypeScript**, **Python**, **Flask**) and privacy-first native **Android** apps (**Kotlin**, **Jetpack Compose**, **Room SQLite**).
 - **Background:** Completed Higher Secondary education in 2025 (Physics, Chemistry, Maths, Computer) and began coding in 2026. Actively solving programming problems daily.
 
 <br/>
@@ -38,20 +38,30 @@
 
 | Area | Technologies |
 | :--- | :--- |
-| **Languages** | `C` `C++` `Python` `JavaScript (ES6+)` `TypeScript` `HTML5` `CSS3` |
-| **Frontend & UI** | `React` `Next.js` `Tailwind CSS` `Three.js` `GSAP` |
-| **Backend & Databases** | `Flask` `Node.js` `SQLite` `Firebase` |
-| **Developer Tools** | `Git` `GitHub` `VS Code` `Linux / Bash` `Postman` `GCC / Clang` |
+| **Languages** | `C` `C++` `Kotlin` `Python` `JavaScript (ES6+)` `TypeScript` `HTML5` `CSS3` |
+| **Frontend & Mobile** | `React` `Next.js` `Jetpack Compose` `Tailwind CSS` `Three.js` `GSAP` |
+| **Backend & Databases** | `Flask` `Node.js` `Room SQLite` `SQLite` `Firebase` |
+| **Developer Tools** | `Git` `GitHub` `Android Studio` `VS Code` `Linux / Bash` `Postman` `GCC / Clang` |
 
 <br/>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,react,nextjs,tailwind,flask,sqlite,firebase,git,github,vscode,linux&theme=dark" alt="Technical Skills" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,kotlin,python,js,ts,react,nextjs,tailwind,flask,sqlite,firebase,git,github,androidstudio,vscode,linux&theme=dark" alt="Technical Skills" />
 </p>
 
 ---
 
 ## Projects
+
+### [LedzR](https://ledzr.vercel.app/)
+**Private Offline Cashbook, Expense Tracker & Budget Manager for Android**
+
+- **Problem:** Most mobile expense and budget apps require mandatory cloud accounts, display intrusive ads, upload sensitive receipts to remote servers, and make quick on-the-go logging slow.
+- **Solution:** Built a zero-ads, offline-first Android cashbook (`com.ledzr.app`) featuring a 24/7 screen-gated **Quick Shake-to-Add** overlay, multi-workspace ledgers, on-device Camera Receipt OCR, branded PDF/Excel/CSV reports, Biometric & Stealth Decoy PIN locks, and passphrase-protected AES-256 `.lzbk` + least-privilege Google Drive (`drive.file`) backups.
+- **Stack:** `Kotlin` • `Jetpack Compose` • `Room SQLite` • `CameraX OCR` • `AES-256-GCM`
+- **Links:** [Official Website](https://ledzr.vercel.app/) &bull; [Expense Tracker App](https://ledzr.vercel.app/expense-tracker-app) &bull; [Budget Manager App](https://ledzr.vercel.app/budget-manager-app) &bull; [Income & Expense Tracker](https://ledzr.vercel.app/income-expense-tracker) &bull; [Download APK (v1.0.3)](https://ledzr.vercel.app/download) &bull; [GitHub Releases](https://github.com/isar-durganand/LedzR-Website)
+
+<br/>
 
 ### [Printify Notes](https://www.printifynotes.in/)
 **In-Browser Document Dark-Mode Inverter & PDF Privacy Engine**
@@ -87,7 +97,7 @@
 
 - **Overview:** A school management platform built with Flask and SQLite for managing student records, attendance, fees, and administrative announcements.
 - **Stack:** `Python` • `Flask` • `SQLite` • `JavaScript` • `HTML/CSS`
-- **Links:** [GitHub Repository](https://github.com/isar-durganand/sarva-gyan-academy)
+- **Links:** [Live App](https://durganand.pythonanywhere.com) &bull; [GitHub Repository](https://github.com/isar-durganand/sarva-gyan-academy)
 
 ---
 
