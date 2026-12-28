@@ -69,7 +69,7 @@
 - **Problem:** Students downloading lecture slides with dark backgrounds waste excessive printer ink. Existing online tools require uploading private student documents to third-party servers.
 - **Solution:** A client-side processing pipeline using HTML5 Canvas that inverts dark backgrounds to pure white while preserving text and diagram contrast. Zero server costs, 100% private.
 - **Stack:** `React` • `TypeScript` • `Tailwind CSS` • `Vite` • `HTML5 Canvas`
-- **Links:** [Live App](https://www.printifynotes.in/)
+- **Links:** [Live App](https://www.printifynotes.in/) &bull; [Public GitHub Documentation](https://github.com/isar-durganand/printifynotes-docs)
 
 <br/>
 
