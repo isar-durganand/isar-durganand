@@ -61,9 +61,9 @@ First-year **B.Tech Computer Science & Engineering** student at MRIIRS, Faridaba
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,cpp,python,js,ts,kotlin,react,nextjs,tailwind,flask,nodejs,firebase,sqlite,git,github,androidstudio,vscode,linux&amp;theme=dark&amp;perline=9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c,cpp,python,js,ts,kotlin,react,nextjs,tailwind,flask,nodejs,firebase,sqlite,git,github,androidstudio,vscode,linux&amp;theme=light&amp;perline=9" />
-    <img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,kotlin,react,nextjs,tailwind,flask,nodejs,firebase,sqlite,git,github,androidstudio,vscode,linux&amp;theme=light&amp;perline=9" alt="C, C++, Python, JavaScript, TypeScript, Kotlin, React, Next.js, Tailwind, Flask, Node.js, Firebase, SQLite, Git, GitHub, Android Studio, VS Code and Linux" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c%2Ccpp%2Cpython%2Cjs%2Cts%2Ckotlin%2Creact%2Cnextjs%2Ctailwind%2Cflask%2Cnodejs%2Cfirebase%2Csqlite%2Cgit%2Cgithub%2Candroidstudio%2Cvscode%2Clinux&amp;theme=dark&amp;perline=9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c%2Ccpp%2Cpython%2Cjs%2Cts%2Ckotlin%2Creact%2Cnextjs%2Ctailwind%2Cflask%2Cnodejs%2Cfirebase%2Csqlite%2Cgit%2Cgithub%2Candroidstudio%2Cvscode%2Clinux&amp;theme=light&amp;perline=9" />
+    <img src="https://skillicons.dev/icons?i=c%2Ccpp%2Cpython%2Cjs%2Cts%2Ckotlin%2Creact%2Cnextjs%2Ctailwind%2Cflask%2Cnodejs%2Cfirebase%2Csqlite%2Cgit%2Cgithub%2Candroidstudio%2Cvscode%2Clinux&amp;theme=light&amp;perline=9" alt="C, C++, Python, JavaScript, TypeScript, Kotlin, React, Next.js, Tailwind, Flask, Node.js, Firebase, SQLite, Git, GitHub, Android Studio, VS Code and Linux" />
   </picture>
 </p>
 
