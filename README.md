@@ -1,76 +1,78 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./header.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./header-light.svg" />
-  <img src="./header-light.svg" width="100%" alt="Durganand Ishar — Web, Android and computer science. B.Tech CSE at MRIIRS, 2026–2030." />
+  <img src="./header-light.svg" width="100%" alt="Durganand Ishar — developer portfolio, MRIIRS B.Tech CSE 2026–2030" />
 </picture>
 
-**I build practical software with thoughtful interfaces and a focus on privacy.**
+<p align="center">
+  <a href="https://www.durganand.tech/"><b>Portfolio ↗</b></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/durganandishar/"><b>LinkedIn ↗</b></a> &nbsp; · &nbsp;
+  <a href="mailto:isardurganand@gmail.com"><b>Email ↗</b></a>
+</p>
 
-I'm a first-year Computer Science & Engineering student at MRIIRS, Faridabad, currently building web and Android products while strengthening my foundations in C, C++ and data structures.
+## About me
 
-[Portfolio ↗](https://www.durganand.tech/) · [LinkedIn ↗](https://www.linkedin.com/in/durganandishar/) · [Email ↗](mailto:isardurganand@gmail.com)
+First-year **B.Tech Computer Science & Engineering** student at MRIIRS, Faridabad. I build web and Android products that solve everyday problems, with a focus on privacy and a thoughtful user experience. Currently strengthening my foundations in **C/C++, data structures and algorithms**.
 
-## Selected work
+| Education | Focus |
+| :--- | :--- |
+| **MRIIRS · B.Tech CSE** (2026–2030) | Full-stack development, native Android, algorithms |
+| **Class 12 — 95%** · **Class 10 — 93.75%** | Physics, Chemistry, Maths & Computer Science |
 
-### 01 / [Printify Notes](https://www.printifynotes.in/)
+## Featured products
 
-**Free PDF and study tools for students.** Convert dark lecture slides into print-ready notes, compress and merge PDFs, resize exam photos and use a built-in focus timer. The browser-based tools process files locally.
+<a href="https://www.printifynotes.in/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/printify-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/printify-light.svg" />
+  <img src="./assets/printify-light.svg" width="100%" alt="Printify Notes: free PDF tools for students" />
+</picture>
+</a>
+
+**Printify Notes** helps students turn dark lecture slides into print-ready notes and prepare exam documents. Its browser PDF tools process files locally; the platform also offers Focus Mode and other study tools.
 
 `React` · `TypeScript` · `Vite` · `Tailwind CSS` · `Canvas`
 
-[Visit website ↗](https://www.printifynotes.in/) · [Public documentation & feedback ↗](https://github.com/isar-durganand/printifynotes-docs)
+**[Open Printify Notes ↗](https://www.printifynotes.in/)** &nbsp; · &nbsp; [Public GitHub documentation](https://github.com/isar-durganand/printifynotes-docs)
 
----
+<a href="https://ledzr.vercel.app/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ledzr-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/ledzr-light.svg" />
+  <img src="./assets/ledzr-light.svg" width="100%" alt="LedzR: offline-first personal finance for Android" />
+</picture>
+</a>
 
-### 02 / [LedzR](https://ledzr.vercel.app/)
-
-**Offline-first personal finance for Android.** A cashbook, expense tracker and budget manager with quick-entry gestures, on-device receipt OCR, multi-workspace ledgers, encrypted backups and PDF/Excel/CSV reports.
+**LedzR** is a private Android cashbook, expense tracker and budget manager. It supports quick-entry gestures, on-device receipt OCR, multiple workspaces, report exports and encrypted backups.
 
 `Kotlin` · `Jetpack Compose` · `Room` · `CameraX` · `AES-256-GCM`
 
-[Explore app ↗](https://ledzr.vercel.app/) · [Download APK ↗](https://ledzr.vercel.app/download) · [GitHub ↗](https://github.com/isar-durganand/LedzR-Website)
+**[Explore LedzR ↗](https://ledzr.vercel.app/)** &nbsp; · &nbsp; [Download APK](https://ledzr.vercel.app/download) &nbsp; · &nbsp; [GitHub](https://github.com/isar-durganand/LedzR-Website)
 
----
+### Other projects
 
-### 03 / [JoSAA College Predictor](https://josaacollegepredictor.vercel.app/)
-
-**A clearer way to explore engineering admissions.** Uses historical counselling cutoffs and rank, category and quota filters to help aspirants shortlist IITs, NITs and IIITs. Estimates are guidance, not guaranteed admission outcomes.
-
-`Python` · `Flask` · `React` · `Data analytics`
-
-[Try predictor ↗](https://josaacollegepredictor.vercel.app/) · [GitHub ↗](https://github.com/isar-durganand/josaapredictor)
-
----
-
-### More projects
-
-- **[Personal portfolio](https://www.durganand.tech/)** — interactive typography, WebGL and scroll-driven motion with React, Three.js, GSAP and Lenis.
-- **[Sarva Gyan Academy](https://github.com/isar-durganand/sarva-gyan-academy)** — a school administration portal for student records, attendance, fees and announcements using Flask and SQLite. [Live app ↗](https://durganand.pythonanywhere.com)
-
-## Technical toolkit
-
-| Area | Technologies |
+| Project | Overview |
 | :--- | :--- |
-| Languages | C, C++, Kotlin, Python, JavaScript, TypeScript |
-| Web | React, Next.js, HTML, CSS, Tailwind CSS, Three.js, GSAP |
-| Android | Jetpack Compose, Room, Android Studio |
-| Backend & data | Flask, Node.js, SQLite, Firebase |
-| Workflow | Git, GitHub, VS Code, Linux, Bash, Postman, GCC, Clang |
+| [**JoSAA College Predictor**](https://josaacollegepredictor.vercel.app/) | Rank and cutoff analytics for engineering admissions. [Source](https://github.com/isar-durganand/josaapredictor) |
+| [**Personal portfolio**](https://www.durganand.tech/) | Interactive WebGL, typography and scroll-driven motion. |
+| [**Sarva Gyan Academy**](https://github.com/isar-durganand/sarva-gyan-academy) | Flask school management portal for student records, attendance and fees. |
 
-## Education & current focus
+## Technology stack
 
-**B.Tech · Computer Science & Engineering**  
-Manav Rachna International Institute of Research and Studies (MRIIRS), Faridabad · 2026–2030
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,cpp,python,js,ts,kotlin,react,nextjs,tailwind,flask,nodejs,firebase,sqlite,git,github,androidstudio,vscode,linux&amp;theme=dark&amp;perline=9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c,cpp,python,js,ts,kotlin,react,nextjs,tailwind,flask,nodejs,firebase,sqlite,git,github,androidstudio,vscode,linux&amp;theme=light&amp;perline=9" />
+    <img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,kotlin,react,nextjs,tailwind,flask,nodejs,firebase,sqlite,git,github,androidstudio,vscode,linux&amp;theme=light&amp;perline=9" alt="C, C++, Python, JavaScript, TypeScript, Kotlin, React, Next.js, Tailwind, Flask, Node.js, Firebase, SQLite, Git, GitHub, Android Studio, VS Code and Linux" />
+  </picture>
+</p>
 
-Currently studying programming fundamentals, memory, pointers, algorithms and data structures in C and C++. Applying those fundamentals to practical software projects.
-
-<details>
-  <summary>Earlier education</summary>
-
-  - Ideal Public School, Faridabad · Higher Secondary (PCM + CS), 2023–2025 · 95%
-  - Janaki English Boarding School, Biratnagar · Secondary (SEE), 2023 · 93.75%
-
-</details>
+| Area | Tools |
+| :--- | :--- |
+| Languages | C, C++, Python, Kotlin, JavaScript, TypeScript |
+| Web & mobile | React, Next.js, Tailwind CSS, Jetpack Compose, Three.js, GSAP |
+| Backend & data | Flask, Node.js, Firebase, SQLite, Room |
+| Developer workflow | Git, GitHub, Android Studio, VS Code, Linux, Postman, GCC, Clang |
 
 ## GitHub activity
 
@@ -81,3 +83,4 @@ Currently studying programming fundamentals, memory, pointers, algorithms and da
 </picture>
 
 [View contribution history ↗](https://github.com/isar-durganand?tab=overview) · [Browse repositories ↗](https://github.com/isar-durganand?tab=repositories)
+

@@ -1,18 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="256" viewBox="0 0 960 256" role="img" aria-labelledby="title desc">
-  <title id="title">Durganand Ishar</title>
-  <desc id="desc">Personal developer portfolio banner with a geometric DI monogram.</desc>
-  <rect x="0.5" y="0.5" width="959" height="255" rx="13" fill="#F4F6F9" stroke="#D6DCE5"/>
-  <path d="M42 39h35" stroke="#135CBA" stroke-width="3" stroke-linecap="round"/>
-  <text x="89" y="45" fill="#495B70" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" letter-spacing="2">DEVELOPER / PORTFOLIO</text>
-  <text x="42" y="126" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="700" letter-spacing="-2.4" fill="#192533">Durganand Ishar</text>
-  <text x="45" y="163" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#495B70">Web, Android &amp; computer science.</text>
-  <path d="M42 186H651" stroke="#D6DCE5"/>
-  <text x="44" y="215" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#135CBA" letter-spacing="1">MRIIRS  /  B.TECH CSE</text>
-  <text x="650" y="215" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#495B70" text-anchor="end">2026–2030</text>
-  <rect x="696" y="29" width="236" height="198" rx="7" fill="#E0EAF7"/>
-  <path d="M712 171H916M712 85H916M760 45V211M866 45V211" stroke="#B8CEE8" stroke-width="1" stroke-dasharray="3 5"/>
-  <path d="M726 59h18m-18 0v18m190-18h-18m18 0v18M726 197h18m-18 0v-18m190 18h-18m18 0v-18" fill="none" stroke="#B8CEE8" stroke-width="1.5"/>
-  <path d="M758 83h22c27 0 45 18 45 45s-18 45-45 45h-22z" fill="none" stroke="#245EA4" stroke-width="11" stroke-linejoin="round"/>
-  <path d="M862 83v90" stroke="#245EA4" stroke-width="11" stroke-linecap="square"/>
-  <circle cx="862" cy="66" r="4" fill="#135CBA"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="288" viewBox="0 0 960 288" role="img" aria-labelledby="title desc">
+<title id="title">Durganand Ishar, developer and CSE student</title><desc id="desc">Developer portfolio with a project index and design grid.</desc>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#DCE6F3" stroke-width=".65" fill="none"/></pattern><clipPath id="round"><rect width="960" height="288" rx="14"/></clipPath></defs>
+<g clip-path="url(#round)"><rect width="960" height="288" fill="#F7F9FC"/><rect x="586" y="0" width="374" height="288" fill="#ECF1F8"/><rect x="586" y="0" width="374" height="288" fill="url(#grid)"/>
+<path d="M586 0V288" stroke="#D0DAE7"/>
+<path d="M40 34H62" stroke="#145AAB" stroke-width="3" stroke-linecap="round"/>
+<text x="72" y="39" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="14" fill="#145AAB" letter-spacing="2">DEVELOPER PORTFOLIO</text>
+<text x="39" y="104" font-family="Arial, Helvetica, sans-serif" font-size="57" font-weight="700" fill="#152238" letter-spacing="-2.6">Durganand</text>
+<text x="39" y="161" font-family="Arial, Helvetica, sans-serif" font-size="57" font-weight="700" fill="#152238" letter-spacing="-2.6">Ishar</text>
+<text x="41" y="194" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="500" fill="#53647B">Web &amp; Android development. C/C++ &amp; DSA.</text>
+<path d="M40 218 H547" stroke="#D0DAE7"/>
+<circle cx="45" cy="247" r="4" fill="#15744A"/><text x="57" y="252" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#152238">MRIIRS / B.TECH CSE</text><text x="547" y="252" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#53647B">2026–2030</text>
+<g transform="translate(609 27)"><rect width="327" height="234" rx="9" fill="#FFFFFF" stroke="#D0DAE7"/><path d="M16 43H311" stroke="#D0DAE7"/>
+<text x="17" y="28" font-family="Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#53647B">~/selected-work</text><circle cx="303" cy="23" r="4" fill="#15744A"/>
+<g transform="translate(16 58)"><rect width="38" height="38" rx="6" fill="#D8E7FA"/><rect x="10" y="7" width="14" height="22" rx="2" fill="none" stroke="#145AAB" stroke-width="1.7"/><path d="M13 14h8m-8 4h8m-8 4h5" stroke="#145AAB" stroke-width="1.5"/><text x="50" y="15" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#152238">Printify Notes</text><text x="50" y="32" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#53647B">Browser PDF tools</text><text x="295" y="23" text-anchor="end" font-family="Consolas, monospace" font-size="12" fill="#145AAB">01</text></g><g transform="translate(16 113)"><rect width="38" height="38" rx="6" fill="#D8E7FA"/><path d="M9 29V10m0 19h21m-15-4v-6m6 6V15m6 10V9" stroke="#145AAB" stroke-width="2.3" stroke-linecap="round"/><text x="50" y="15" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#152238">LedzR</text><text x="50" y="32" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#53647B">Offline Android finance</text><text x="295" y="23" text-anchor="end" font-family="Consolas, monospace" font-size="12" fill="#145AAB">02</text></g><g transform="translate(16 168)"><rect width="38" height="38" rx="6" fill="#D8E7FA"/><path d="M9 25l8-8 6 4 9-12" fill="none" stroke="#145AAB" stroke-width="2" stroke-linecap="round"/><circle cx="9" cy="25" r="2" fill="#145AAB"/><circle cx="32" cy="9" r="2" fill="#145AAB"/><text x="50" y="15" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#152238">JoSAA Predictor</text><text x="50" y="32" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#53647B">Admissions data</text><text x="295" y="23" text-anchor="end" font-family="Consolas, monospace" font-size="12" fill="#145AAB">03</text></g>
+</g></g><rect x=".5" y=".5" width="959" height="287" rx="14" fill="none" stroke="#D0DAE7"/>
 </svg>
